@@ -1,0 +1,7 @@
+﻿  Source.cpp
+C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №1\Lab_01\Lab_01_02\Source.cpp(4,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  Truth.cpp
+C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №1\Lab_01\Lab_01_02\Truth.cpp(78,27): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №1\Lab_01\Lab_01_02\Truth.cpp(92,27): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+  Generating Code...
+  Lab_01_02.vcxproj -> C:\Users\olegs\Desktop\Проекти\Програмування дискретних структур\Лабораторна робота №1\Lab_01\x64\Debug\Lab_01_02.exe
